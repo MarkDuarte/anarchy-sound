@@ -23,7 +23,7 @@ export default {
     ] as [RuleConfigSeverity, RuleConfigCondition, TargetCaseType[]],
     'subject-empty': [RuleConfigSeverity.Error, 'never'] as const,
     'subject-full-stop': [RuleConfigSeverity.Error, 'never', '.'] as const,
-    'type-case': [RuleConfigSeverity.Error, 'lower-case'] as const,
+    'type-case': [RuleConfigSeverity.Error, 'always', 'lowercase'] as const,
     'type-empty': [RuleConfigSeverity.Error, 'never'] as const,
     'type-enum': [
       RuleConfigSeverity.Error,

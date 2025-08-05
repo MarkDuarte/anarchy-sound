@@ -6,8 +6,14 @@
   "private": true,
   "license": "UNLICENSED",
   "type": "module",
+  "config": {
+    "commitizen": {
+      "path": "./node_modules/cz-git"
+    }
+  },
   "scripts": {
     "build": "nest build",
+    "commit": "commit",
     "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
     "start": "nest start",
     "start:dev": "nest start --watch",
